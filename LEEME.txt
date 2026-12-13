@@ -1,0 +1,18 @@
+SITIO WEB: COSAS QUE NECESITAMOS PARA REPARAR UNA PC
+
+Archivos:
+- index.html: página de inicio
+- herramientas.html: herramientas
+- materiales.html: materiales y repuestos
+- seguridad.html: normas de seguridad
+- reparacion.html: pasos básicos
+- videos.html: enlaces a videos
+- estilos.css: diseño compartido de todas las páginas
+
+Cómo abrir:
+1. Extrae la carpeta del archivo ZIP.
+2. Abre la carpeta guia_reparacion_pc.
+3. Haz doble clic en index.html para abrir el sitio en el navegador.
+4. Mantén todos los archivos en la misma carpeta para que funcionen los enlaces.
+
+Las imágenes se cargan desde Internet, por lo que necesitas conexión para verlas.

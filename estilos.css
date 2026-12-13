@@ -1,0 +1,30 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--azul:#5c125d;--azul2:#781787;--claro:#eef6fa;--texto:#3a2446;--acento:#f4a261}
+body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:var(--texto);background:#f7fafc}
+header{background:linear-gradient(120deg,#52125d,#531787);color:white;padding:28px 7%;text-align:center}
+header h1{font-family:'Montserrat', sans-serif;
+    font-weight: 800(1.7rem,4vw,2.5rem);margin-bottom:8px}
+header p{max-width:780px;margin:auto}
+nav{background:#340b46;display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding:10px}
+nav a{color:white;text-decoration:none;padding:10px 14px;border-radius:6px;font-weight:bold}
+nav a:hover,nav a.activo{background:#6c2499}
+main{width:min(1100px,92%);margin:30px auto}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center;background:white;padding:22px;border-radius:14px;box-shadow:0 5px 18px #123b5d14}
+.hero img{width:100%;height:300px;object-fit:cover;border-radius:10px}
+h2{color:var(--azul);margin:24px 0 12px}
+h3{color:var(--azul2);margin:12px 0 7px}
+p{margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:18px 0}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px #3f125d12}
+.card img{width:100%;height:165px;object-fit:cover}
+.card .contenido{padding:16px}
+.bloque{background:white;padding:20px;border-radius:12px;margin:16px 0;box-shadow:0 3px 12px #4a125d0d}
+ul,ol{padding-left:24px;margin:10px 0}
+li{margin:6px 0}
+.btn,.video{display:inline-block;background:var(--azul2);color:white;text-decoration:none;padding:10px 15px;border-radius:7px;margin:8px 5px 4px 0;font-weight:bold}
+.btn:hover,.video:hover{background:var(--azul)}
+.nota{border-left:5px solid var(--acento);background:#fff7ed;padding:14px 17px;border-radius:7px;margin:16px 0}
+footer{text-align:center;background:#330b46;color:white;padding:22px;margin-top:40px}
+small{color:#746186}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{height:220px}nav a{padding:8px;font-size:.9rem}}
